@@ -1,0 +1,28 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/services", "destination": "/services.html" },
+    { "source": "/solutions", "destination": "/solutions.html" },
+    { "source": "/technologies", "destination": "/technologies.html" },
+    { "source": "/technologies/sap", "destination": "/technologies/sap.html" },
+    { "source": "/technologies/netsuite", "destination": "/technologies/netsuite.html" },
+    { "source": "/technologies/dynamics365", "destination": "/technologies/dynamics365.html" },
+    { "source": "/technologies/workday", "destination": "/technologies/workday.html" },
+    { "source": "/technologies/aws", "destination": "/technologies/aws.html" },
+    { "source": "/technologies/azure", "destination": "/technologies/azure.html" },
+    { "source": "/technologies/google-cloud", "destination": "/technologies/google-cloud.html" },
+    { "source": "/technologies/ibm-cloud", "destination": "/technologies/ibm-cloud.html" },
+    { "source": "/technologies/salesforce", "destination": "/technologies/salesforce.html" },
+    { "source": "/technologies/servicenow", "destination": "/technologies/servicenow.html" },
+    { "source": "/technologies/hubspot", "destination": "/technologies/hubspot.html" },
+    { "source": "/technologies/zendesk", "destination": "/technologies/zendesk.html" },
+    { "source": "/technologies/snowflake", "destination": "/technologies/snowflake.html" },
+    { "source": "/technologies/databricks", "destination": "/technologies/databricks.html" },
+    { "source": "/technologies/powerbi", "destination": "/technologies/powerbi.html" },
+    { "source": "/technologies/tableau", "destination": "/technologies/tableau.html" },
+    { "source": "/industries", "destination": "/industries.html" },
+    { "source": "/about", "destination": "/about.html" },
+    { "source": "/resources", "destination": "/resources.html" },
+    { "source": "/contact", "destination": "/contact.html" }
+  ]
+}

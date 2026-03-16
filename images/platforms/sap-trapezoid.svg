@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 48" fill="#000">
+  <path d="M4 4v40h36l16-40H4z" fill="none" stroke="#000" stroke-width="1.5"/>
+  <text x="12" y="30" font-family="Arial, sans-serif" font-size="16" font-weight="700">SAP</text>
+</svg>

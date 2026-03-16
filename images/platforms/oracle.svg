@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 48" fill="#000">
+  <g transform="scale(0.9) translate(0,2)">
+    <path d="M16.412 4.412h-8.82a7.588 7.588 0 0 0-.008 15.176h8.828a7.588 7.588 0 0 0 0-15.176zm-.193 12.502H7.786a4.915 4.915 0 0 1 0-9.828h8.433a4.914 4.914 0 1 1 0 9.828z"/>
+  </g>
+  <text x="32" y="34" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0.04em">ORACLE<tspan font-size="12" baseline-shift="super">®</tspan></text>
+</svg>
