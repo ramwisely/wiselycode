@@ -3,6 +3,11 @@
     { "source": "/", "destination": "/index.html" },
     { "source": "/services", "destination": "/services.html" },
     { "source": "/solutions", "destination": "/solutions.html" },
+    { "source": "/products", "destination": "/products.html" },
+    { "source": "/products/ai-healthcare-inventory-copilot", "destination": "/products/ai-healthcare-inventory-copilot.html" },
+    { "source": "/products/patient-appointment-ai-assistant", "destination": "/products/patient-appointment-ai-assistant.html" },
+    { "source": "/products/prescription-reminder-ai", "destination": "/products/prescription-reminder-ai.html" },
+    { "source": "/products/medical-supply-demand-forecasting", "destination": "/products/medical-supply-demand-forecasting.html" },
     { "source": "/technologies", "destination": "/technologies.html" },
     { "source": "/technologies/sap", "destination": "/technologies/sap.html" },
     { "source": "/technologies/netsuite", "destination": "/technologies/netsuite.html" },
@@ -22,6 +27,7 @@
     { "source": "/technologies/tableau", "destination": "/technologies/tableau.html" },
     { "source": "/industries", "destination": "/industries.html" },
     { "source": "/about", "destination": "/about.html" },
+    { "source": "/careers", "destination": "/careers.html" },
     { "source": "/resources", "destination": "/resources.html" },
     { "source": "/contact", "destination": "/contact.html" }
   ]
