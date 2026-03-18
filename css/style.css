@@ -89,6 +89,9 @@ img {
   -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid var(--border-subtle);
   transition: background 0.3s var(--ease-out), border-color 0.3s var(--ease-out);
+  /* Safari: prevent color/opacity bleed affecting logo */
+  isolation: isolate;
+  -webkit-font-smoothing: antialiased;
 }
 
 .header.scrolled {
@@ -136,14 +139,23 @@ img {
   flex-shrink: 0;
 }
 
-.logo-wisely-ai .logo-img {
+/* Header logo: white on dark navbar, Safari-safe visibility */
+.header .logo-wisely-ai {
+  color: #ffffff;
+}
+.header .logo-wisely-ai .logo-img {
   height: 36px;
   width: auto;
   max-width: 220px;
   display: block;
   object-fit: contain;
-  filter: drop-shadow(0 0 8px rgba(124, 107, 255, 0.25)) drop-shadow(0 0 16px rgba(91, 124, 255, 0.12));
-  transition: transform 0.3s var(--ease-out), filter 0.3s var(--ease-out);
+  opacity: 1;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  /* No filter on logo - Safari can render filters poorly; white SVG provides contrast */
+  filter: none;
+  -webkit-filter: none;
+  transition: transform 0.3s var(--ease-out);
 }
 
 @media (min-width: 480px) {
@@ -159,9 +171,10 @@ img {
   }
 }
 
-.logo-wisely-ai:hover .logo-img {
+.header .logo-wisely-ai:hover .logo-img {
   transform: scale(1.02);
-  filter: drop-shadow(0 0 10px rgba(124, 107, 255, 0.35)) drop-shadow(0 0 20px rgba(91, 124, 255, 0.2));
+  filter: none;
+  -webkit-filter: none;
 }
 
 .logo-w {

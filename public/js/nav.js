@@ -39,7 +39,7 @@
     var ctaHtml = cta ? '<a href="' + cta.href + '" class="btn-nav">' + cta.label + '</a>' : '';
     return (
       '<nav class="nav container" role="navigation">' +
-        '<a href="/" class="logo logo-wisely-ai"><img src="/images/wisely-ai-labs-logo.svg" alt="Wisely" class="logo-img"></a>' +
+        '<a href="/" class="logo logo-wisely-ai"><img src="/images/wisely-ai-labs-logo-header.svg" alt="Wisely" class="logo-img"></a>' +
         '<div class="nav-center">' +
           '<ul class="nav-links">' + linkItems + '</ul>' +
           ctaHtml +
